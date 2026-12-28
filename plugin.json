@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wb-search-place",
+  "version": "1.0.0",
+  "description": "Кто выше вас в поиске Wildberries и кто из них в рекламе: места, цены, размеры и отзывы конкурентов.",
+  "author": {
+    "name": "mpdata",
+    "url": "https://mpdata.dev"
+  },
+  "homepage": "https://mpdata.dev/docs/start/mcp",
+  "repository": "https://github.com/mpdata-dev/wildberries-competitors-mcp",
+  "license": "MIT",
+  "keywords": [
+    "wildberries",
+    "wildberries-mcp",
+    "wb",
+    "mcp",
+    "вайлдберриз",
+    "rank-tracking",
+    "competitor-analysis",
+    "marketplace"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Место в поиске WB",
+        "shortDescription": "Кто выше вас в поиске Wildberries",
+        "developerName": "mpdata",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://mpdata.dev",
+        "defaultPrompt": [
+          "Кто выше меня на Wildberries по запросу «плед 150×200»? Мой артикул: впишите свой",
+          "Кто в рекламе на первых сорока местах Wildberries по запросу «плед 150×200»?"
+        ],
+        "brandColor": "#C8F031",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

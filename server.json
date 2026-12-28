@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.mpdata/ozon-wildberries",
+  "title": "mpdata: Ozon и Wildberries",
+  "description": "Ozon and Wildberries live data: prices, stock, search places, ads, reviews, sellers",
+  "websiteUrl": "https://mpdata.dev",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/mpdata-dev/ozon-prices-mcp/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/mpdata-dev/ozon-prices-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mpdata.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Only for clients without browser sign-in: \"Bearer <key>\". Free key: https://app.mpdata.dev/keys?new=1",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "wb-search-place",
+  "version": "1.0.0",
+  "description": "Кто выше вас в поиске Wildberries и кто из них в рекламе: места, цены, размеры и отзывы конкурентов.",
+  "author": {
+    "name": "mpdata",
+    "url": "https://mpdata.dev"
+  },
+  "homepage": "https://mpdata.dev/docs/start/mcp",
+  "repository": "https://github.com/mpdata-dev/wildberries-competitors-mcp",
+  "license": "MIT",
+  "keywords": [
+    "wildberries",
+    "wildberries-mcp",
+    "wb",
+    "mcp",
+    "вайлдберриз",
+    "rank-tracking",
+    "competitor-analysis",
+    "marketplace"
+  ],
+  "displayName": "Место в поиске WB",
+  "mcpServers": {
+    "mpdata": {
+      "type": "http",
+      "url": "https://api.mpdata.dev/mcp"
+    }
+  }
+}

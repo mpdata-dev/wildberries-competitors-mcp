@@ -1,0 +1,15 @@
+{
+  "name": "wildberries-competitors-mcp",
+  "description": "Кто выше вас в поиске Wildberries и кто из них в рекламе: места, цены, размеры и отзывы конкурентов.",
+  "owner": {
+    "name": "mpdata",
+    "url": "https://mpdata.dev"
+  },
+  "plugins": [
+    {
+      "name": "wb-search-place",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
