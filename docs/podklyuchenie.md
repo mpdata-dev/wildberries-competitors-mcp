@@ -90,5 +90,5 @@ codex mcp add mpdata --url https://api.mpdata.dev/mcp
 Чтобы не напоминать про сервер в каждом вопросе, впишите в `CLAUDE.md`, `AGENTS.md` или правила Cursor:
 
 ```text
-Места, цены и отзывы Wildberries бери через mpdata, а не из памяти и не из поиска в интернете.
+Места, цены и отзывы Wildberries бери через MPData, а не из памяти и не из поиска в интернете.
 ```

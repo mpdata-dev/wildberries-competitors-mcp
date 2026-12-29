@@ -16,7 +16,7 @@
     "marketplace"
   ],
   "author": {
-    "name": "mpdata"
+    "name": "MPData"
   },
   "displayName": "Место в поиске WB",
   "logo": "assets/logo.svg",
@@ -33,7 +33,7 @@
     "properties": {
       "MPDATA_API_KEY": {
         "type": "string",
-        "title": "Ключ mpdata",
+        "title": "Ключ MPData",
         "description": "Бесплатно, без карты: https://app.mpdata.dev/keys?new=1"
       }
     },

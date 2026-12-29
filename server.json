@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.mpdata/ozon-wildberries",
-  "title": "mpdata: Ozon и Wildberries",
+  "title": "MPData: Ozon и Wildberries",
   "description": "Ozon and Wildberries live data: prices, stock, search places, ads, reviews, sellers",
   "websiteUrl": "https://mpdata.dev",
   "icons": [

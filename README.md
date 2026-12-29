@@ -149,7 +149,7 @@ MCP — это способ подключить к чату внешний се
   <img src="assets/logos-light.webp" width="100%" alt="Claude, Claude Code, Codex, Cursor, VS Code, Gemini">
 </picture></p>
 
-Данные даёт наш сервис [mpdata](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp). Бесплатно 1 000 кредитов в месяц, без карты. Проверять 10 запросов каждый день стоит около 300, так что хватит и на вопросы о ценах и отзывах. Сервису уходят ваш запрос и артикулы.
+Данные даёт наш сервис [MPData](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp). Бесплатно 1 000 кредитов в месяц, без карты. Проверять 10 запросов каждый день стоит около 300, так что хватит и на вопросы о ценах и отзывах. Сервису уходят ваш запрос и артикулы.
 
 **Уже подключали `mpdata` для Ozon?** Второй раз не нужно, поставьте только [навык](skills/wb-search-place/SKILL.md). Понадобится [Node.js](https://nodejs.org/):
 
@@ -160,7 +160,7 @@ npx skills add mpdata-dev/wildberries-competitors-mcp
 ### Claude
 
 1. Нажмите [«Добавить в Claude»](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=mpdata&connectorUrl=https://api.mpdata.dev/mcp), сверьте адрес `https://api.mpdata.dev/mcp` и нажмите «Add».
-2. Нажмите «Connect», войдите в кабинет mpdata и нажмите «Разрешить».
+2. Нажмите «Connect», войдите в кабинет MPData и нажмите «Разрешить».
 3. В новом чате напишите запрос и артикул.
 
 Бесплатного тарифа Claude достаточно, на нём можно держать один свой коннектор.
@@ -211,7 +211,7 @@ ChatGPT подключается на тарифах Business, Enterprise и Edu
 - `get_sellers`, `get_other_sellers`: рейтинг, реквизиты и процент выкупа. Похожие предложения других продавцов.
 - `get_documents`, `get_filters`, `find_brands_or_sellers`, `browse_categories`: сертификаты, фильтры, бренды и категории.
 
-Здесь лежат файлы подключения, навык и примеры, сам сервер работает на стороне mpdata. Нашли ошибку или есть идея? Напишите в [Issues](https://github.com/mpdata-dev/wildberries-competitors-mcp/issues), только без ключа.
+Здесь лежат файлы подключения, навык и примеры, сам сервер работает на стороне MPData. Нашли ошибку или есть идея? Напишите в [Issues](https://github.com/mpdata-dev/wildberries-competitors-mcp/issues), только без ключа.
 
 <a href="https://github.com/mpdata-dev/ozon-prices-mcp"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/end-phone-dark.webp">

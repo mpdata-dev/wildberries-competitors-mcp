@@ -4,7 +4,7 @@
   "description": "Кто выше вас в поиске Wildberries и кто из них в рекламе: места, цены, размеры и отзывы конкурентов.",
   "settings": [
     {
-      "name": "Ключ mpdata",
+      "name": "Ключ MPData",
       "description": "1 000 кредитов в месяц бесплатно, без карты. Создать ключ: https://app.mpdata.dev/keys?new=1",
       "envVar": "MPDATA_API_KEY",
       "sensitive": true
