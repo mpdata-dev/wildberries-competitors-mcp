@@ -52,6 +52,17 @@ class FilesTest(unittest.TestCase):
         for link in re.findall(r"""(?:\]\(|src="|srcset=")([^)"#:]+)[)"]""", text):
             self.assertTrue((ROOT / link).exists(), link)
 
+    def test_links_to_sections(self):
+        text = (ROOT / "README.md").read_text(encoding="utf-8")
+        # Каталоги дописывают к «#якорь» адрес blob/main, и ссылка ведёт на 404.
+        self.assertNotRegex(text, r"""(?:\]\(|href=")#""")
+        titles = re.findall(r"^#+ (.+)$", text, re.M)
+        anchors = {re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-") for title in titles}
+        anchors.update(re.findall(r'<a id="([^"]+)"', text))
+        links = re.findall(re.escape(load("plugin.json")["repository"]) + r"""#([^)"]+)""", text)
+        self.assertTrue(links)
+        self.assertLessEqual(set(links), anchors)
+
 
 if __name__ == "__main__":
     unittest.main()
