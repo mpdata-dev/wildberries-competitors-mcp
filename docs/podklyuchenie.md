@@ -1,10 +1,10 @@
-# Другие агенты
+# Другие способы подключения
 
 Claude, Claude Code, Codex, Cursor и VS Code описаны в [README](../README.md#start).
 
 ## ChatGPT
 
-Свой сервер можно добавить только на тарифах Business, Enterprise и Edu ([справка OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)). С личным аккаунтом используйте Claude, подойдёт и бесплатный.
+Свой сервер можно добавить только на тарифах Business, Enterprise и Edu. На Business это могут сделать администраторы и владельцы, на Enterprise и Edu ещё и участники, которым администратор дал разрешение ([справка OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)). С личным аккаунтом используйте Claude, подойдёт и бесплатный.
 
 1. Откройте в браузере [страницу плагинов](https://chatgpt.com/plugins), нажмите «+» → «Add custom MCP server» и введите любое название.
 2. Вставьте `https://api.mpdata.dev/mcp` в поле «Connection» и выберите «OAuth».
@@ -40,7 +40,7 @@ mkdir -p ~/.cursor && touch ~/.cursor/mcp.json && open -e ~/.cursor/mcp.json
 cmd /c mkdir "%USERPROFILE%\.cursor" & notepad "%USERPROFILE%\.cursor\mcp.json"
 ```
 
-Добавьте в файл сервер со своим ключом, сохраните и перезапустите Cursor:
+Если других серверов в файле нет, замените всё содержимое этими настройками и вставьте свой ключ вместо `ваш-ключ`. Сохраните файл и перезапустите Cursor:
 
 ```json
 {
@@ -56,7 +56,7 @@ cmd /c mkdir "%USERPROFILE%\.cursor" & notepad "%USERPROFILE%\.cursor\mcp.json"
 <details>
 <summary>Если в файле уже есть другой сервер</summary>
 
-Поставьте после него запятую и допишите `mpdata`:
+Если `mpdata` уже есть, замените только его настройки. Если нет, поставьте запятую после последнего сервера и допишите `mpdata`:
 
 ```json
 {

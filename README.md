@@ -185,11 +185,11 @@ codex mcp login mpdata
 
 ### Cursor и VS Code
 
-Нажмите [«Добавить в Cursor»](https://cursor.com/en/install-mcp?name=mpdata&config=eyJ1cmwiOiJodHRwczovL2FwaS5tcGRhdGEuZGV2L21jcCIsImF1dGgiOnsiQ0xJRU5UX0lEIjoiaHR0cHM6Ly9jdXJzb3IuY29tL29hdXRoL21jcC1jbGllbnQuanNvbiJ9fQ%3D%3D) или [«Добавить в VS Code»](https://vscode.dev/redirect/mcp/install?name=mpdata&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.mpdata.dev%2Fmcp%22%7D), подтвердите установку и войдите в браузере. Cursor теперь называется Grok Build, шаги те же.
+Нажмите [«Добавить в Cursor»](https://cursor.com/install-mcp?name=mpdata&config=eyJ1cmwiOiJodHRwczovL2FwaS5tcGRhdGEuZGV2L21jcCIsImF1dGgiOnsiQ0xJRU5UX0lEIjoiaHR0cHM6Ly9jdXJzb3IuY29tL29hdXRoL21jcC1jbGllbnQuanNvbiJ9fQ%3D%3D) или [«Добавить в VS Code»](https://vscode.dev/redirect/mcp/install?name=mpdata&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.mpdata.dev%2Fmcp%22%7D), подтвердите установку и войдите в браузере. Cursor теперь называется Grok Build, шаги те же.
 
 ### Остальные
 
-ChatGPT подключается на тарифах Business, Enterprise и Edu. Как подключить его и Gemini CLI и как войти по ключу, описано [отдельно](docs/podklyuchenie.md). Не получилось? Посмотрите [таблицу ошибок](https://mpdata.dev/docs/start/mcp?utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp#если-не-получилось).
+В ChatGPT свой сервер можно добавить только на тарифах Business, Enterprise и Edu. На Business это могут сделать администраторы и владельцы, на Enterprise и Edu ещё и участники, которым администратор дал разрешение ([справка OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)). Как подключить ChatGPT и Gemini CLI и как войти по ключу, описано [отдельно](docs/podklyuchenie.md). Не получилось? Посмотрите [таблицу ошибок](https://mpdata.dev/docs/start/mcp?utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp#если-не-получилось).
 
 ## Что внутри
 
