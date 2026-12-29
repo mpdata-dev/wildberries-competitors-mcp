@@ -149,7 +149,7 @@ MCP — это способ подключить к чату внешний се
   <img src="assets/logos-light.webp" width="100%" alt="Claude, Claude Code, Codex, Cursor, VS Code, Gemini">
 </picture></p>
 
-Данные даёт наш сервис [mpdata](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp). Бесплатно 1 000 кредитов в месяц, карта не нужна. Проверять 10 запросов каждый день стоит около 300, так что хватит и на вопросы о ценах и отзывах. Сервису уходят ваш запрос и артикулы.
+Данные даёт наш сервис [mpdata](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp). Бесплатно 1 000 кредитов в месяц, без карты. Проверять 10 запросов каждый день стоит около 300, так что хватит и на вопросы о ценах и отзывах. Сервису уходят ваш запрос и артикулы.
 
 **Уже подключали `mpdata` для Ozon?** Второй раз не нужно, поставьте только [навык](skills/wb-search-place/SKILL.md). Понадобится [Node.js](https://nodejs.org/):
 
