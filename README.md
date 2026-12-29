@@ -10,16 +10,16 @@
 </picture></p>
 
 <p>
-<a href="#start"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-claude-dark.png"><img src="assets/btn-claude-light.png" height="44" alt="Добавить в Claude"></picture></a>
-<a href="#start"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cursor-dark.png"><img src="assets/btn-cursor-light.png" height="44" alt="Добавить в Cursor"></picture></a>
-<a href="#start"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-vscode-dark.png"><img src="assets/btn-vscode-light.png" height="44" alt="Добавить в VS Code"></picture></a>
+<a href="https://github.com/mpdata-dev/wildberries-competitors-mcp#start"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-claude-dark.png"><img src="assets/btn-claude-light.png" height="44" alt="Добавить в Claude"></picture></a>
+<a href="https://github.com/mpdata-dev/wildberries-competitors-mcp#start"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cursor-dark.png"><img src="assets/btn-cursor-light.png" height="44" alt="Добавить в Cursor"></picture></a>
+<a href="https://github.com/mpdata-dev/wildberries-competitors-mcp#start"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-vscode-dark.png"><img src="assets/btn-vscode-light.png" height="44" alt="Добавить в VS Code"></picture></a>
 </p>
 
 # MCP для Wildberries: кто выше вас в поиске
 
 Узнайте своё место в поиске Wildberries и сравните свой товар с теми, кто стоит выше. Ответ приходит прямо в чат с Claude, Cursor или Codex. Кабинет подключать не нужно.
 
-MCP — это способ подключить к чату внешний сервис. Агентом ниже называем сам чат: Claude, Cursor или Codex.
+MCP — способ подключить внешний сервис к AI-агенту: Claude, Cursor или Codex.
 
 ## Спросите, кто выше вас
 
@@ -44,7 +44,7 @@ MCP — это способ подключить к чату внешний се
   <img src="assets/answer-light.webp" width="100%" alt="Вопрос: кто выше меня по запросу «плед 150×200» и кто из них в рекламе. Ответ: вы на 7-м месте, без учёта рекламы на 4-м. Ниже таблица из семи товаров: место, реклама, цена, рейтинг с отзывами и доставка">
 </picture></p>
 
-Пример учебный, товары и цены выдуманы. Ответ целиком лежит [в примерах](examples/otvety.md).
+[Ответ целиком](examples/otvety.md)
 
 ## Кто выше вас за счёт рекламы
 
@@ -149,7 +149,7 @@ MCP — это способ подключить к чату внешний се
   <img src="assets/logos-light.webp" width="100%" alt="Claude, Claude Code, Codex, Cursor, VS Code, Gemini">
 </picture></p>
 
-Данные даёт наш сервис [MPData](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp). Бесплатно 1 000 кредитов в месяц, без карты. Проверять 10 запросов каждый день стоит около 300, так что хватит и на вопросы о ценах и отзывах. Сервису уходят ваш запрос и артикулы.
+Данные даёт наш сервис [MPData](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp): 1 000 кредитов в месяц бесплатно, без карты.
 
 **Уже подключали `mpdata` для Ozon?** Второй раз не нужно, поставьте только [навык](skills/wb-search-place/SKILL.md). Понадобится [Node.js](https://nodejs.org/):
 
@@ -163,7 +163,7 @@ npx skills add mpdata-dev/wildberries-competitors-mcp
 2. Нажмите «Connect», войдите в кабинет MPData и нажмите «Разрешить».
 3. В новом чате напишите запрос и артикул.
 
-Бесплатного тарифа Claude достаточно, на нём можно держать один свой коннектор.
+На бесплатном тарифе можно добавить только один свой коннектор.
 
 ### Claude Code
 
@@ -185,7 +185,7 @@ codex mcp login mpdata
 
 ### Cursor и VS Code
 
-Нажмите [«Добавить в Cursor»](https://cursor.com/en/install-mcp?name=mpdata&config=eyJ1cmwiOiJodHRwczovL2FwaS5tcGRhdGEuZGV2L21jcCIsImF1dGgiOnsiQ0xJRU5UX0lEIjoiaHR0cHM6Ly9jdXJzb3IuY29tL29hdXRoL21jcC1jbGllbnQuanNvbiIsInNjb3BlcyI6WyJvZmZsaW5lX2FjY2VzcyJdfX0%3D) или [«Добавить в VS Code»](https://vscode.dev/redirect/mcp/install?name=mpdata&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.mpdata.dev%2Fmcp%22%7D), подтвердите установку и войдите в браузере. Cursor теперь называется Grok Build, шаги те же.
+Нажмите [«Добавить в Cursor»](https://cursor.com/en/install-mcp?name=mpdata&config=eyJ1cmwiOiJodHRwczovL2FwaS5tcGRhdGEuZGV2L21jcCIsImF1dGgiOnsiQ0xJRU5UX0lEIjoiaHR0cHM6Ly9jdXJzb3IuY29tL29hdXRoL21jcC1jbGllbnQuanNvbiJ9fQ%3D%3D) или [«Добавить в VS Code»](https://vscode.dev/redirect/mcp/install?name=mpdata&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.mpdata.dev%2Fmcp%22%7D), подтвердите установку и войдите в браузере. Cursor теперь называется Grok Build, шаги те же.
 
 ### Остальные
 
@@ -207,11 +207,12 @@ ChatGPT подключается на тарифах Business, Enterprise и Edu
 - `search_products`: поиск в порядке выдачи, рекламные места отмечены.
 - `get_prices`: цена для всех и с WB Кошельком, остаток по размерам. От 30 штук остаток показан как «не меньше».
 - `get_products`, `get_variants`: карточка целиком, цвета и размеры.
-- `get_reviews`, `get_questions`: отзывы и вопросы, часть от общего числа, до 1 000 на товар.
-- `get_sellers`, `get_other_sellers`: рейтинг, реквизиты и процент выкупа. Похожие предложения других продавцов.
+- `get_reviews`, `get_questions`: отзывы, примерно до 1 000 на товар, и вопросы.
+- `get_sellers`: рейтинг, реквизиты и процент выкупа.
+- `get_other_sellers`: кто ещё продаёт такой товар и за сколько.
 - `get_documents`, `get_filters`, `find_brands_or_sellers`, `browse_categories`: сертификаты, фильтры, бренды и категории.
 
-Здесь лежат файлы подключения, навык и примеры, сам сервер работает на стороне MPData. Нашли ошибку или есть идея? Напишите в [Issues](https://github.com/mpdata-dev/wildberries-competitors-mcp/issues), только без ключа.
+Нашли ошибку или есть идея? Напишите в [Issues](https://github.com/mpdata-dev/wildberries-competitors-mcp/issues). Ключ не присылайте.
 
 <a href="https://github.com/mpdata-dev/ozon-prices-mcp"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/end-phone-dark.webp">
@@ -222,4 +223,4 @@ ChatGPT подключается на тарифах Business, Enterprise и Edu
 
 *Wildberries MCP server: search positions, ads and competitors for Claude, Cursor, VS Code and Codex.*
 
-[MIT](LICENSE) · [Чью работу взяли](THIRD_PARTY.md)
+[MIT](LICENSE) · [Сторонние компоненты](THIRD_PARTY.md)

@@ -1,34 +1,40 @@
-# Подключение в других программах
+# Другие агенты
 
-Claude, Claude Code, Codex, Cursor и VS Code описаны в [README](../README.md#start). Здесь всё остальное.
+Claude, Claude Code, Codex, Cursor и VS Code описаны в [README](../README.md#start).
 
 ## ChatGPT
 
-Нужен тариф Business, Enterprise или Edu и, возможно, помощь администратора. На [странице плагинов](https://chatgpt.com/plugins) нажмите «+» → «Add custom MCP server», вставьте `https://api.mpdata.dev/mcp`, выберите «OAuth» и нажмите «Create as a plugin». Установите плагин, войдите в кабинет, а в новом чате введите @ и выберите его.
+Свой MCP-сервер можно добавить только на тарифах Business, Enterprise и Edu, нужны права или разрешение администратора ([справка OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)). С личным аккаунтом используйте Claude, подойдёт и бесплатный.
+
+1. Откройте в браузере [страницу плагинов](https://chatgpt.com/plugins), нажмите «+» → «Add custom MCP server» и введите любое название.
+2. Вставьте `https://api.mpdata.dev/mcp` в поле «Connection» и выберите «OAuth».
+3. Отметьте «I understand and want to continue», нажмите «Create as a plugin» и установите плагин.
+4. Откроется кабинет: войдите и нажмите «Разрешить».
+5. Начните новый чат, введите @ и выберите плагин.
 
 ## Gemini CLI
 
-Сначала [создайте ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp), это бесплатно. Выполните в терминале. Установщик спросит ключ и поставит сервер с навыком:
+Сначала [создайте ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp), это бесплатно. При установке Gemini CLI попросит его.
 
 ```bash
 gemini extensions install https://github.com/mpdata-dev/wildberries-competitors-mcp
 ```
 
-## Другая программа
+## Другой агент
 
-В другой программе укажите адрес `https://api.mpdata.dev/mcp`, тип Streamable HTTP. Если браузер для входа не открылся, добавьте заголовок `Authorization: Bearer ваш-ключ`.
+Укажите адрес сервера `https://api.mpdata.dev/mcp`, транспорт Streamable HTTP. Если агент не открывает вход в браузере, передайте API-ключ в заголовке `Authorization: Bearer ваш-ключ`.
 
 ## Cursor по ключу
 
-Запасной способ, если браузер для входа не открылся. [Создайте ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp) и откройте файл настроек.
+Если браузер для входа не открылся, [создайте ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp) и откройте файл настроек.
 
-На macOS вставьте в «Терминал»:
+На Mac выполните в Терминале:
 
 ```bash
 mkdir -p ~/.cursor && touch ~/.cursor/mcp.json && open -e ~/.cursor/mcp.json
 ```
 
-В Windows нажмите Win + R и вставьте:
+В Windows нажмите Win + R, вставьте команду и согласитесь создать файл:
 
 ```bat
 cmd /c mkdir "%USERPROFILE%\.cursor" & notepad "%USERPROFILE%\.cursor\mcp.json"
@@ -70,14 +76,14 @@ cmd /c mkdir "%USERPROFILE%\.cursor" & notepad "%USERPROFILE%\.cursor\mcp.json"
 
 ## Только сервер, без навыка
 
-Claude Code. Чтобы подключить один сервер, выполните в терминале:
+Claude Code:
 
 ```bash
 claude mcp add --scope user --transport http mpdata https://api.mpdata.dev/mcp
 claude mcp login mpdata
 ```
 
-Codex. Вход откроется в браузере сам:
+Codex:
 
 ```bash
 codex mcp add mpdata --url https://api.mpdata.dev/mcp

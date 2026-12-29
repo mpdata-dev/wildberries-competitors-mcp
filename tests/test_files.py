@@ -51,6 +51,8 @@ class FilesTest(unittest.TestCase):
         text = (ROOT / "README.md").read_text(encoding="utf-8")
         for link in re.findall(r"""(?:\]\(|src="|srcset=")([^)"#:]+)[)"]""", text):
             self.assertTrue((ROOT / link).exists(), link)
+        # Каталоги дописывают к «#якорь» адрес blob/main, и ссылка ведёт на 404.
+        self.assertNotRegex(text, r"""(?:\]\(|href=")#""")
 
 
 if __name__ == "__main__":
