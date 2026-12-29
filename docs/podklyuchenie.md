@@ -4,7 +4,7 @@ Claude, Claude Code, Codex, Cursor и VS Code описаны в [README](../READ
 
 ## ChatGPT
 
-Свой MCP-сервер можно добавить только на тарифах Business, Enterprise и Edu, нужны права или разрешение администратора ([справка OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)). С личным аккаунтом используйте Claude, подойдёт и бесплатный.
+Свой сервер можно добавить только на тарифах Business, Enterprise и Edu ([справка OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)). С личным аккаунтом используйте Claude, подойдёт и бесплатный.
 
 1. Откройте в браузере [страницу плагинов](https://chatgpt.com/plugins), нажмите «+» → «Add custom MCP server» и введите любое название.
 2. Вставьте `https://api.mpdata.dev/mcp` в поле «Connection» и выберите «OAuth».
