@@ -4,9 +4,9 @@
   "description": "Кто выше вас в поиске Wildberries и кто из них в рекламе: места, цены, размеры и отзывы конкурентов.",
   "author": {
     "name": "MPData",
-    "url": "https://mpdata.dev"
+    "url": "https://mpdata.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=wildberries-competitors-mcp"
   },
-  "homepage": "https://mpdata.dev/docs/start/mcp",
+  "homepage": "https://mpdata.dev/docs/start/mcp?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=wildberries-competitors-mcp",
   "repository": "https://github.com/mpdata-dev/wildberries-competitors-mcp",
   "license": "MIT",
   "keywords": [

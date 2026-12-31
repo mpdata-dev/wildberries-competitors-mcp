@@ -5,7 +5,7 @@
   "settings": [
     {
       "name": "Ключ MPData",
-      "description": "Данные даёт MPData. Есть бесплатный тариф, без карты. Создать ключ: https://app.mpdata.dev/keys?new=1",
+      "description": "Данные даёт MPData. Есть бесплатный тариф, без карты. Создать ключ: https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=wildberries-competitors-mcp",
       "envVar": "MPDATA_API_KEY",
       "sensitive": true
     }

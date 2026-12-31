@@ -3,7 +3,7 @@
   "name": "dev.mpdata/ozon-wildberries",
   "title": "MPData: Ozon и Wildberries",
   "description": "Ozon and Wildberries live data: prices, stock, search places, ads, reviews, sellers",
-  "websiteUrl": "https://mpdata.dev",
+  "websiteUrl": "https://mpdata.dev/?utm_source=mcp-registry&utm_medium=referral&utm_campaign=mcp",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/mpdata-dev/ozon-prices-mcp/main/assets/icon.png",
@@ -25,7 +25,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Only for clients without browser sign-in: \"Bearer <key>\". Free key: https://app.mpdata.dev/keys?new=1",
+          "description": "Only for clients without browser sign-in: \"Bearer <key>\". Free key: https://app.mpdata.dev/keys?new=1&utm_source=mcp-registry&utm_medium=referral&utm_campaign=mcp",
           "isRequired": false,
           "isSecret": true
         }
