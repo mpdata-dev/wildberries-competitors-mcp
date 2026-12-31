@@ -149,7 +149,7 @@ MCP — способ подключить внешний сервис к AI-аг
   <img src="assets/logos-light.webp" width="100%" alt="Claude, Claude Code, Codex, Cursor, VS Code, Gemini">
 </picture></p>
 
-Данные даёт наш сервис [MPData](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp): 1 000 кредитов в месяц бесплатно, без карты.
+Данные даёт [MPData](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp). Есть бесплатный тариф, без карты.
 
 **Уже подключали `mpdata` для Ozon?** Второй раз не нужно, поставьте только [навык](skills/wb-search-place/SKILL.md). Понадобится [Node.js](https://nodejs.org/):
 
@@ -160,10 +160,10 @@ npx skills add mpdata-dev/wildberries-competitors-mcp
 ### Claude
 
 1. Нажмите [«Добавить в Claude»](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=mpdata&connectorUrl=https://api.mpdata.dev/mcp), сверьте адрес `https://api.mpdata.dev/mcp` и нажмите «Add».
-2. Нажмите «Connect», войдите в кабинет MPData и нажмите «Разрешить».
+2. Нажмите «Connect», войдите и нажмите «Разрешить».
 3. В новом чате напишите запрос и артикул.
 
-На бесплатном тарифе можно добавить только один свой коннектор.
+На бесплатном тарифе самого Claude можно добавить только один свой коннектор.
 
 ### Claude Code
 
