@@ -149,7 +149,7 @@ MCP — способ подключить внешний сервис к AI-аг
   <img src="assets/logos-light.webp" width="100%" alt="Claude, Claude Code, Codex, Cursor, VS Code, Gemini">
 </picture></p>
 
-Данные даёт [MPData](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp). Есть бесплатный тариф, без карты.
+Данные даёт [MPData](https://mpdata.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=wildberries-competitors-mcp). Есть бесплатный тариф, без карты.
 
 **Уже подключали `mpdata` для Ozon?** Второй раз не нужно, поставьте только [навык](skills/wb-search-place/SKILL.md). Понадобится [Node.js](https://nodejs.org/):
 
@@ -189,7 +189,7 @@ codex mcp login mpdata
 
 ### Остальные
 
-В ChatGPT свой сервер можно добавить только на тарифах Business, Enterprise и Edu. На Business это могут сделать администраторы и владельцы, на Enterprise и Edu ещё и участники, которым администратор дал разрешение ([справка OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)). Как подключить ChatGPT и Gemini CLI и как войти по ключу, описано [отдельно](docs/podklyuchenie.md). Не получилось? Посмотрите [таблицу ошибок](https://mpdata.dev/docs/start/mcp?utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp#если-не-получилось).
+В ChatGPT свой сервер можно добавить только на тарифах Business, Enterprise и Edu. На Business это могут сделать администраторы и владельцы, на Enterprise и Edu ещё и участники, которым администратор дал разрешение ([справка OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)). Как подключить ChatGPT и Gemini CLI и как войти по ключу, описано [отдельно](docs/podklyuchenie.md). Не получилось? Посмотрите [таблицу ошибок](https://mpdata.dev/docs/start/mcp?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=wildberries-competitors-mcp#если-не-получилось).
 
 ## Что внутри
 

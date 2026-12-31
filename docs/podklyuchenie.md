@@ -14,7 +14,7 @@ Claude, Claude Code, Codex, Cursor и VS Code описаны в [README](../READ
 
 ## Gemini CLI
 
-Сначала [создайте ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp), это бесплатно. При установке Gemini CLI попросит его.
+Сначала [создайте ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=wildberries-competitors-mcp), это бесплатно. При установке Gemini CLI попросит его.
 
 ```bash
 gemini extensions install https://github.com/mpdata-dev/wildberries-competitors-mcp
@@ -26,7 +26,7 @@ gemini extensions install https://github.com/mpdata-dev/wildberries-competitors-
 
 ## Cursor по ключу
 
-Если браузер для входа не открылся, [создайте ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=wildberries-competitors-mcp) и откройте файл настроек.
+Если браузер для входа не открылся, [создайте ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=wildberries-competitors-mcp) и откройте файл настроек.
 
 На Mac выполните в Терминале:
 

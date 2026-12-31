@@ -2,7 +2,7 @@
   "name": "wb-search-place",
   "version": "1.0.2",
   "description": "Кто выше вас в поиске Wildberries и кто из них в рекламе: места, цены, размеры и отзывы конкурентов.",
-  "homepage": "https://mpdata.dev/docs/start/mcp",
+  "homepage": "https://mpdata.dev/docs/start/mcp?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=wildberries-competitors-mcp",
   "repository": "https://github.com/mpdata-dev/wildberries-competitors-mcp",
   "license": "MIT",
   "keywords": [
@@ -34,7 +34,7 @@
       "MPDATA_API_KEY": {
         "type": "string",
         "title": "Ключ MPData",
-        "description": "Данные даёт MPData. Есть бесплатный тариф, без карты. Создать ключ: https://app.mpdata.dev/keys?new=1"
+        "description": "Данные даёт MPData. Есть бесплатный тариф, без карты. Создать ключ: https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=wildberries-competitors-mcp"
       }
     },
     "required": [
