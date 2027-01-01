@@ -59,6 +59,6 @@ license: MIT
 ## Если не получилось
 
 - **Инструментов `mpdata` нет или ошибка 401.** Нужно войти. Claude Code: `/mcp`, выбрать `mpdata`, подтвердить вход в браузере. Для входа по ключу дай ссылку: https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=wildberries-competitors-mcp. Скажи: «Данные даёт MPData. Есть бесплатный тариф, без карты.» Не проси прислать ключ в чат.
-- **`insufficient_credits`.** Кредиты кончились. Не повторяй запрос. Скажи, сколько нужно (`credits_required`) и сколько осталось, покажи, что успел собрать, и дай ссылку <https://app.mpdata.dev/billing?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=wildberries-competitors-mcp>: там видно, когда придут новые.
+- **`insufficient_credits`.** Не повторяй запрос. Покажи, что успел собрать, и напиши: «Кредиты закончились. Докупить: <https://app.mpdata.dev/billing?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=wildberries-competitors-mcp>».
 - **`rate_limited`, `timeout`, `unavailable`, `upstream_error`.** Подожди `retry_after_seconds` и повтори один раз. Снова ошибка — так и скажи.
 - **Пустой список.** Напиши, что по запросу ничего не пришло, и предложи запрос короче. Место не придумывай.
