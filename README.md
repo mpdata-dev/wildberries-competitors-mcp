@@ -202,7 +202,7 @@ codex mcp login mpdata
 
 Навык [`wb-search-place`](skills/wb-search-place/SKILL.md) учит агента считать место с рекламой и без неё. Если товара не видно в поиске, агент сначала проверит, есть ли он в наличии.
 
-Сервер только читает открытые страницы Wildberries:
+Инструменты сервера:
 
 - `search_products`: поиск в порядке выдачи, рекламные места отмечены.
 - `get_prices`: цена для всех и с WB Кошельком, остаток по размерам. От 30 штук остаток показан как «не меньше».
@@ -212,7 +212,7 @@ codex mcp login mpdata
 - `get_other_sellers`: кто ещё продаёт такой товар и за сколько.
 - `get_documents`, `get_filters`, `find_brands_or_sellers`, `browse_categories`: сертификаты, фильтры, бренды и категории.
 
-Нашли ошибку или есть идея? Напишите в [Issues](https://github.com/mpdata-dev/wildberries-competitors-mcp/issues). Ключ не присылайте.
+Нашли ошибку или есть идея? Напишите в [Issues](https://github.com/mpdata-dev/wildberries-competitors-mcp/issues).
 
 <a href="https://github.com/mpdata-dev/ozon-prices-mcp"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/end-phone-dark.webp">
