@@ -6,10 +6,10 @@
   "websiteUrl": "https://mpdata.dev/?utm_source=mcp-registry&utm_medium=referral&utm_campaign=mcp",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/mpdata-dev/ozon-prices-mcp/main/assets/icon.png",
+      "src": "https://mpdata.dev/apple-icon.png",
       "mimeType": "image/png",
       "sizes": [
-        "512x512"
+        "180x180"
       ]
     }
   ],
